@@ -149,7 +149,3 @@ If you encounter the error `"Please provide a valid cache path."` during `compos
 
 If you'd like to contribute to this project, please open an issue or submit a pull request.
 
-## License
-
-VTC All Rights Reserved.
-
